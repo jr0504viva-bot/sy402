@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Go Navy Beat Army</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #00205b, #c5b358);
+            color: #ffffff;
+            text-align: center;
+        }
+
+        header {
+            padding: 60px 20px;
+            background: rgba(0, 0, 0, 0.35);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        h2 {
+            font-weight: 300;
+            margin-top: 0;
+            color: #c5b358;
+        }
+
+        .divider {
+            width: 120px;
+            height: 4px;
+            background: #c5b358;
+            margin: 30px auto;
+            border-radius: 2px;
+        }
+
+        section {
+            padding: 50px 20px;
+        }
+
+        .card {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .card h3 {
+            color: #c5b358;
+            margin-bottom: 15px;
+        }
+
+        .fortnite {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .fortnite span {
+            color: #00ffff;
+            font-weight: bold;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #00205b;
+            background: #c5b358;
+            border-radius: 40px;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        footer {
+            padding: 30px;
+            font-size: 0.9rem;
+            background: rgba(0, 0, 0, 0.5);
+            color: #dddddd;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Go Navy</h1>
+        <h2>Beat Army</h2>
+        <div class="divider"></div>
+        <p>Honor. Courage. Commitment.</p>
+    </header>
+
+    <section>
+        <div class="card">
+            <h3>Navy vs Army</h3>
+            <p>
+                One team brings discipline, precision, and dominance on land, sea,
+                air, and cyber. The other… well, they tried.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <div class="card fortnite">
+            <h3>Fortnite Energy</h3>
+            <p>
+                Navy drops in like it’s a <span>perfect Battle Bus jump</span> —
+                landing first, looting fast, and controlling the zone.
+            </p>
+            <p>
+                Army gets caught outside the storm while Navy secures the
+                <span>Victory Royale</span>.
+            </p>
+            <p>
+                High ground. Smart rotations. Clean execution.
+            </p>
+            <a href="#" class="button">Victory Royale</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>⚓ Go Navy. Beat Army. ⚓</p>
+        <p>Made by <strong>MIDN Ruppe</strong></p>
+    </footer>
+
+</body>
+</html>
